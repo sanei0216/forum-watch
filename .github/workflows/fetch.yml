@@ -31,9 +31,12 @@ jobs:
           UA = {"User-Agent": "Mozilla/5.0 (forum-watch)"}
           os.makedirs("data", exist_ok=True)
 
-          def get(url):
-              req = urllib.request.Request(url, headers=UA)
-              with urllib.request.urlopen(req, timeout=60) as r:
+          import http.cookiejar
+          opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+
+          def get(url, data=None):
+              req = urllib.request.Request(url, data=data, headers=UA)
+              with opener.open(req, timeout=60) as r:
                   return r.read().decode("utf-8", "replace")
 
           class ToText(HTMLParser):
@@ -67,28 +70,47 @@ jobs:
           now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
           meta = {"fetched_at_utc": now, "files": {}, "errors": []}
 
-          def save(name, url):
+          def save(name, url, data=None, label=None):
               try:
-                  txt, links = to_text(get(url))
+                  html = get(url, data)
+                  txt, links = to_text(html)
               except Exception as e:
-                  meta["errors"].append(f"{url}: {e}")
-                  return []
+                  meta["errors"].append(f"{label or url}: {e}")
+                  return None, []
               with open(f"data/{name}.txt", "w", encoding="utf-8") as f:
-                  f.write(f"SOURCE: {url}\nFETCHED_AT_UTC: {now}\n\n{txt}\n")
-              meta["files"][name] = url
-              return links
+                  f.write(f"SOURCE: {label or url}\nFETCHED_AT_UTC: {now}\n\n{txt}\n")
+              meta["files"][name] = label or url
+              return html, links
 
-          links = save("forum_list", f"{BASE}/Forum.aspx")
+          def prev_page(url, html):
+              # 分頁是 ASP.NET postback：找出目前頁（沒有連結的數字）與前一頁的 postback 目標
+              targets = []
+              for t in re.finditer(r"href=\"javascript:__doPostBack\((?:&#39;|')(ctl00\$ContentPlaceHolder1\$rptPagerTop\$ctl\d+\$lnkPageTop)(?:&#39;|')[^\"]*\"[^>]*>\s*(\d+)\s*<", html):
+                  targets.append((int(t.group(2)), t.group(1)))
+              if not targets:
+                  return
+              nums = [n for n, _ in targets]
+              # 目前頁 = 連結頁碼以外、最接近的那一頁；最新頁通常是最後一頁 = max+1
+              cur = max(nums) + 1 if max(nums) < 99 else None
+              cand = [x for x in targets if cur and x[0] == cur - 1] or [max(targets)]
+              num, target = cand[0]
+              hidden = dict(re.findall(r"<input[^>]+type=\"hidden\"[^>]+name=\"([^\"]+)\"[^>]+value=\"([^\"]*)\"", html))
+              import html as H
+              form = {k: H.unescape(v) for k, v in hidden.items()}
+              form["__EVENTTARGET"] = target
+              form["__EVENTARGUMENT"] = ""
+              data = urllib.parse.urlencode(form).encode()
+              save("t228_prev", url, data, label=f"{url} (第 {num} 頁)")
+
+          _, links = save("forum_list", f"{BASE}/Forum.aspx")
           goto = next((l for l in links if "/Forum/228/" in l and "goto=" in l), None)
           if goto:
-              tlinks = save("t228_latest", goto)
-              # 主題內的其他分頁連結（含前一頁），最多存 6 個
-              seen, n = {goto}, 0
-              for l in tlinks:
-                  if "/Forum/228/" in l and l not in seen and "user=" not in l and "goto=" not in l:
-                      seen.add(l); n += 1
-                      save(f"t228_page{n}", l)
-                      if n >= 6: break
+              html, _ = save("t228_latest", goto)
+              if html:
+                  try:
+                      prev_page(goto, html)
+                  except Exception as e:
+                      meta["errors"].append(f"前一頁: {e}")
           else:
               meta["errors"].append("Forum/228 不在 Forum.aspx 第 1 頁列表")
 
