@@ -1,0 +1,159 @@
+SOURCE: https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?goto=18378
+FETCHED_AT_UTC: 2026-12-09T14:58:43Z
+
+價值投資論壇 | ORCL CRWV NBIS 雲端 Ai | stocks.ddns.net
+ [圖片] 
+ 複利致富
+ <https://stocks.ddns.net/Intro.aspx> 
+    <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$btnForum", "", false, "", "/Forum.aspx", false, true))> 
+ <javascript:__doPostBack('ctl00$btnGlobalSearch','')> 
+ <https://stocks.ddns.net/#> 
+ [圖片] 
+ 登入
+ <https://stocks.ddns.net/#> 
+ Hello!
+ Login <https://stocks.ddns.net/Login.aspx> 
+ 註冊 <https://stocks.ddns.net/Register.aspx> 
+ 介紹
+ <https://stocks.ddns.net/Intro.aspx?view=home> 
+ 篩選器
+ <https://stocks.ddns.net/Screener.aspx> 
+ GDP
+ <https://stocks.ddns.net/Overview.aspx> 
+ 新手教學
+ <https://stocks.ddns.net/Tutorial.aspx> 
+ ETF
+ <https://stocks.ddns.net/TWETF.aspx> 
+ 贊助
+ <https://stocks.ddns.net/Donate.aspx> 
+ ORCL CRWV NBIS 雲端 Ai
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$lbtn", "", false, "", "/Forum.aspx", false, true))> 
+ 1 <javascript:__doPostBack('ctl00$ContentPlaceHolder1$rptPagerTop$ctl00$lnkPageTop','')> 
+ 2 <javascript:__doPostBack('ctl00$ContentPlaceHolder1$rptPagerTop$ctl01$lnkPageTop','')> 
+ 3
+ [圖片] 
+ 阿宏 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=阿宏> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl00$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-11-04T02:25:20Z
+AI 和面板產業很像
+會逐漸普及，大量運用
+但要大量支本支出維持其優勢
+不投入就輸了
+一開始市場對其估值很高
+發現入不敷出又崩盤
+Anthropic（股票代號： ANT）公佈第三季營收達170億美元，年增1127%，但儘管調整後營業利潤為25億美元，仍錄得5.67億美元的營業虧損。IPO文件中未揭露定價細節。 /SA <https://stockanalysis.com/news/anthropic-third-quarter-revenue-17-billion-ipo-filing/> 
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl01$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-11-04T02:35:06Z
+是哩！贊同阿宏桑
+這正是我們對Ai股存有戒心的原因。
+可是投資人對面板股避之唯恐不及
+卻對Ai股趨之若鶩
+永遠學不會教訓
+ [圖片] 
+ pinkdavid <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=pinkdavid> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl02$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-11-04T03:31:04Z
+擴產、融資、發債、併購這些利多，現在都變成利空訊號。
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl03$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-11-04T03:38:39Z
+發債利率越來越高
+簡直在借高利貸了
+Meta Ai： 
+ORCL最新債 11/2/2026：$100億共5檔，11/4交割，票息7%-8.65%
+•  $20億 2029 7.00%
+•  $17.5億 2031 7.45%
+•  $22.5億 2033 7.85%
+•  $25億 2037 8.00%
+•  $15億 2046 8.65%
+年利息約$7.77億。對比2月$250億僅4.55%-6.85%，因信評降至BBB-/Baa2，利差擴到+240∼335bp，融資成本大增。
+為什麼這麼高？
+對比上一檔，今年2月發的 $250億，票息只有 4.55% 到 6.85%。 
+11月這檔利差已經拉到 +240到+335bp 超過美國公債，主要原因是信評被 S&P 從 BBB 降到 BBB-，Moody's Baa2 負向展望，已經是投資等級最低一級，市場就要求更高的風險貼水。這檔最短的 2029 還 7%，比 Microsoft 10/29 發的最長 2066 的 6.35% 還貴。 
+ [圖片] 
+ pinkdavid <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=pinkdavid> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl04$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-11-06T13:47:44Z
+甲骨文盈再率超過200%，過度投資，危險!
+ [圖片] 
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl05$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-11-07T01:18:20Z
+舊的GPU沒人租，或大幅降價
+這是一場沒完沒了的競賽
+ORCL從金雞母變成吞金怪獸
+ChatGPT： 
+Microsoft 停租舊一代 Nvidia 晶片，反映 AI 算力需求正轉向新世代設備。Oracle 表示舊晶片仍有需求，部分算力已按高出原價 20% 續租或轉售，短期設備價值尚未消失。
+更值得注意的是，Microsoft 正重新檢視逾 800 億美元的外包算力，反映大型客戶對供應商成本及交付效率的不滿。若客戶減少長期租賃，Oracle 將面臨算力價格競爭、資本支出增加及設備折舊壓力。
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl06$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-11-11T13:53:16Z
+盤前+13%
+ChatGPT： 
+CoreWeave營收年增 168%、上調全年營收預測，證明 AI 算力需求仍然強勁；但資本支出高達 370 億至 390 億美元，還有龐大融資及利息負擔。
+CoreWeave 客戶需求強勁：報導指出客戶 2027 年算力需求約為可供應容量的 10 倍。
+CoreWeave 客戶預付款增加：預計未來三個月取得約 90 億美元客戶預付款及訂金，降低部分融資壓力。
+CoreWeave 推出 Forge AI 平台：擴大 AI 雲端服務範圍，不再只依賴 GPU 算力租賃。
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl07$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-11-13T02:00:54Z
+ChatGPT： 
+Nebius（NBIS，AI 雲端運算）：第三季營收 9.808 億美元，營業利益轉正至 5,040 萬美元，但市場對財報及展望反應負面，股價大幅下跌16%。
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl08$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-11-19T09:07:49Z
+Grok： 
+日本Datasection（3905.T）11/16將截至2027年3月營收財測從約1,622億日圓大砍至173億（-89%），淨利由盈轉虧。主因AI基礎設施追加訂單取消，原預估近800億收入僅剩約56億安排費，多個機房也延遲。
+SemiAnalysis拆解：台灣ODM（英業達、技嘉等）製造B200/B300伺服器，落地大阪與雪梨資料中心，經東京中介轉租給佔比高達90%的大客戶（《金融時報》點名騰訊，3年約12億美元合約）。美國「遠端存取管制」一出，客戶抽單，直接戳破市場對AI供應鏈繞道模式的信用焦慮。
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl09$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-11-25T12:37:30Z
+Gemini： 
+信用市場警訊： CoreWeave、甲骨文（Oracle）、軟銀及雲端大廠的 5 年期 CDS 利差同步飆升至新高，CoreWeave 隱含違約機率更一度推升至約 68%，債券價格創低。市場正重估龐大 AI 資本支出的回收期，以及舉債與算力租賃模式的償債能力。
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl10$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-12-08T00:44:24Z
+ChatGPT： 
+AI基建投資開始踩煞車！彭博行業研究將新雲端業者2027～2030年資本支出預測，從1.27兆美元下修至7,548億美元，降幅約40%。
+主要原因：
+融資成本提高，借貸壓力增加。
+資料中心電力供應不足。
+建設及審批進度延誤。
+AI投資報酬率受到質疑。
+可能受影響美股：
+CRWV：AI雲端運算
+NBIS：AI雲端運算
+IREN：AI資料中心
+NVDA：AI半導體
+AVGO：半導體
+MU：記憶體
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$lbtn_bottom", "", false, "", "/Forum.aspx", false, true))> 
+ 1 <javascript:__doPostBack('ctl00$ContentPlaceHolder1$rptPagerBottom$ctl00$lnkPageBottom','')> 
+ 2 <javascript:__doPostBack('ctl00$ContentPlaceHolder1$rptPagerBottom$ctl01$lnkPageBottom','')> 
+ 3
+ 發表意見
+ Name
+ Required
+ 登入
+發言 <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$btnAdd", "", true, "", "", false, true))> 
+ Required
+ 廣告
+ 執行中...
+執行中...
+ 1. 所提供之盈再表資訊，係應用 洪瑞泰先生所授之方法整合而成，相關著作權歸屬洪瑞泰先生所有。 
+ 2. 資料來源包含但不限於各證券商網站、MoneyDJ、Yahoo Finance、Morningstar、TradingView、
+ Stockanalysis 等公開資訊平台；資料之所有權分別歸屬各該網站。
+ 本站不保證資料之即時性、正確性與完整性，亦不對任何錯誤或遺漏所造成之損失負責。
+ 3. 本站所提供之所有資訊，僅供研究與參考之用，並非任何形式之投資建議或交易邀約。
+ 使用者依據本站資訊所進行之任何投資行為，須自行承擔相關風險與盈虧結果，
+ 本站概不負責。
+ © 2026 盈再表網站 All Rights Reserved.
