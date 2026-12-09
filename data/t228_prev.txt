@@ -1,0 +1,247 @@
+SOURCE: https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?goto=18378 (第 2 頁)
+FETCHED_AT_UTC: 2026-12-09T15:02:37Z
+
+價值投資論壇與盈再表 | 討論串 | stocks.ddns.net
+ [圖片] 
+ 複利致富
+ <https://stocks.ddns.net/Intro.aspx> 
+    <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$btnForum", "", false, "", "/Forum.aspx", false, true))> 
+ <javascript:__doPostBack('ctl00$btnGlobalSearch','')> 
+ <https://stocks.ddns.net/#> 
+ [圖片] 
+ 登入
+ <https://stocks.ddns.net/#> 
+ Hello!
+ Login <https://stocks.ddns.net/Login.aspx> 
+ 註冊 <https://stocks.ddns.net/Register.aspx> 
+ 介紹
+ <https://stocks.ddns.net/Intro.aspx?view=home> 
+ 篩選器
+ <https://stocks.ddns.net/Screener.aspx> 
+ GDP
+ <https://stocks.ddns.net/Overview.aspx> 
+ 新手教學
+ <https://stocks.ddns.net/Tutorial.aspx> 
+ ETF
+ <https://stocks.ddns.net/TWETF.aspx> 
+ 贊助
+ <https://stocks.ddns.net/Donate.aspx> 
+ ORCL CRWV NBIS 雲端 Ai
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$lbtn", "", false, "", "/Forum.aspx", false, true))> 
+ 1 <javascript:__doPostBack('ctl00$ContentPlaceHolder1$rptPagerTop$ctl00$lnkPageTop','')> 
+ 2
+ 3 <javascript:__doPostBack('ctl00$ContentPlaceHolder1$rptPagerTop$ctl02$lnkPageTop','')> 
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl00$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2025-12-18T04:04:27Z
+ChatGPT翻譯： 
+甲骨文（Oracle）股價因報導下跌 4%，藍貓頭鷹資本（Blue Owl Capital）不會支持 100 億美元的資料中心投資 [圖片] 
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl01$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2025-12-19T14:47:22Z
+根據《CNBC》周五 (19 日) 報導 <https://m.cnyes.com/news/id/6282851> ，甲骨文 (ORCL-US) 將主導 TikTok 美國業務，消息傳出後股價漲約 6%，截稿前暫報 190.64 美元。這筆交易預計 1 月 22 日完成，讓 TikTok 免於在美國遭禁。
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl02$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-01-27T14:53:47Z
+ORCL是AI股崩盤的金絲雀
+ [圖片] 
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl03$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-01-29T14:53:24Z
+ORCL一直跌，AI股的破口 [圖片] 
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl04$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-01-29T15:09:18Z
+AI股山崩了
+ORCL這種跌法好像要讓艾里森老闆從首富變破產？
+讓很多少年股神從大賺到大賠
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl05$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-02-01T06:58:22Z
+Grok：
+多家媒體報導，美國銀行已大幅減少或停止對Oracle AI資料中心項目的貸款支持。
+  - 原因是市場對Oracle的債務負擔和AI投資回報產生疑慮，信用違約掉期（CDS）價格飆升到近十幾年高點，顯示投資人認為違約風險上升。
+  - 亞洲銀行相對還願意貸款，但利率更高、條件更嚴。
+  - 這導致一些資料中心租賃或建設談判卡住，融資變得更困難。
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl06$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-03-11T00:34:20Z
+Grok：
+Oracle剛在2026年3月10日（美股盤後）公布**財政2026年第3季度財報，業績明顯超預期，雲端業務持續爆發成長，同時大幅上調未來指引，帶動盤後股價急升8%。
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl07$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-03-13T04:23:13Z
+Grok：
+Oracle（ORCL）最近的財報發表會（2026財年第三季，於2026年3月10日舉行）明確針對「SaaS危機」提出強力反駁。
+Applications業務CEO Mike Sicilia ： 「關於市場上所謂的『SaaS apocalypse』（SaaS末日），大家聽過新創公司用AI快速寫碼就能終結SaaS的理論，我完全不同意。我認為AI工具的編碼能力如果我們不採用，才會構成威脅，但我們正在非常迅速地採用。」
+他強調Oracle的優勢在於：  
+- 積極擁抱AI加速自身開發：用AI工具讓小型工程團隊更快推出完整解決方案，不僅加速現有SaaS，還開發全新產品（例如3款Salesforce目前沒有的全新CX應用：lead generation、sales orchestration、website generator，甚至用AI建出新的oracle.com）。  
+- 深度嵌入AI Agent：已在水平後台與產業應用中內建超過1,000個AI Agent（包含銀行套件數百個），這些是免費內建的季度升級功能，不是額外收費。  
+- 完整生態系護城河：Oracle提供端到端的企業級平台（OCI + Fusion ERP + 產業全套），涵蓋任務關鍵型系統（如核心銀行、EHR醫療紀錄、零售供應鏈），不是「一堆AI小功能拼湊」就能取代。客戶實際需求是「把AI直接吃進既有系統」，而不是拋棄核心系統改用新創拼裝。  
+結論直白：「是的，有些較小或單一焦點的SaaS業者可能會被顛覆，但Oracle Corporation絕對不在其中。」
+在Q&A環節，他補充：「我反而認為AI幫助了我們的SaaS地位，讓我們更快進入市場……我們認為AI是顛覆性的，但我們自己才是顛覆者。」
+創辦人兼CTO Larry Ellison 也呼應，提到Oracle不僅預建大量Agent，還提供AI Data Platform開發環境，讓客戶與夥伴自行添加Agent（例如未來Fusion會計系統可讓AI Agent全自動結帳），進一步強化生態系黏性。
+這些反駁搭配實際數據更有力：Q3雲端應用（SaaS）收入年增11%（恆幣），Fusion Cloud ERP +14%、NetSuite +11%、產業別SaaS更達19%，年化跑率達161億美元，完全沒看到危機跡象，反而是AI基礎設施收入暴增243%、多雲資料庫收入暴增531%。
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl08$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-03-13T04:27:54Z
+Grok：
+Oracle（ORCL）在2026財年第三季財報發表會（3月10日）上，針對「大舉投資資料中心導致自由現金流量（FCF）不足」的市場批評，給出非常直接且結構化的反駁。
+執行長 Clay Magouyrk 指出「AI基礎建設始於資料中心與電力供應。我們透過夥伴已取得未來三年超過10吉瓦（GW）的電力與資料中心容量。這些基礎建設投資確實需要資金，但其中超過90%的容量已完全由夥伴資助，剩餘部分將在本月完成。」
+他進一步補充「我們已簽下超過290億美元的新合約，使用『客戶自帶硬體』與『客戶預付』模式，讓我們繼續擴張卻不會對Oracle產生任何負現金流。」
+財務長 Douglas Kehring更是直指市場對現金流的擔憂已過時「你們最該注意的重點是CapEx與Oracle資本需求的『脫鉤』。有了這些額外融資機制，就算CapEx增加，也不需要Oracle自掏腰包。我們仍致力維持投資級信用評級，並嚴守先前宣布的50億美元融資額度（今年已透過債券與強制轉換優先股募得300億美元，超額認購）。」
+### 其他強化反駁的關鍵數據與論點
+- RPO（剩餘履約義務）暴增至5530億美元（年增325%），大部分來自大型AI合約，且「多數新合約不需要Oracle額外募資，因為設備由客戶預付或直接提供GPU」。
+- 營運現金流仍強勁：過去12個月達235億美元，年增13%。雖然FCF因CapEx（FY2026指引仍維持500億美元）暫時為負，但公司強調這是「設備投資而非土地建物」，且毛利率已達32%（高於30%指引），並隨規模擴大持續提升。
+- 融資計畫受控：不預期2026年再發新債券；ATM股權融資尚未啟動；「客戶預付+夥伴資助」模式讓新增大單幾乎零現金壓力。
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl09$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-06-10T23:17:41Z
+盤後-12%
+GDP往下，業績好也沒用
+Gemini：
+甲骨文 (ORCL) 宣佈創紀錄的Q4及2026財年全年業績，雲端基礎設施與AI需求暴增
+全年總營收達674億美元，RPO（剩餘履約義務）大增363%
+ [圖片] 
+ 雜工 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=雜工> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl10$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-07-17T17:53:46Z
+ [圖片] 
+Grok：
+甲骨文（ORCL）股價自高點重挫超過 55%，6 月單月跌幅約 35%，單週最大跌幅達 19%（25 年最差）。主因如下：
+1.AI擴建巨額資本支出  AI 公佈巨額支出資本：2026財年CapEx飆升至557億美元（年增162%），導致自由現金流轉為負237億美元。公司為滿足OpenAI等大型AI合約，積極建置資料中心，但現金大量燒錢。 
+2.債務與融資壓力：總債務達1300億美元，2027財年計畫再籌資400億美元（含債務與股權），引發股本稀釋及信用評級下調疑慮（S&P降至BBB-）。 
+3.獲利轉化疑慮：雖財報亮眼（營收+17%、雲端基礎設施+93%、RPO高達6380億美元），但市場擔心高成本、低毛利AI業務短期難以貢獻利潤，且高度依賴少數大客戶。 
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl11$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-08-12T12:26:04Z
+MS Copilot： 
+CRWV (CoreWeave)：AI雲端公司上調資本支出，股價盤前大漲18%。 
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl12$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-08-13T03:00:45Z
+Grok： 
+Cerebras Systems（美股代碼 CBRS）在2026年8月12日盤後公布第二季財報後，股價一度重挫超過16%。
+投資人主要關注GAAP營收不如預期，以及硬體銷售波動與毛利率偏低（GAAP硬體毛利率僅約1.8%），儘管雲端業務強勁成長、核心數字優於預期，且公司上調全年展望。市場在股價已大幅上揚的情況下，更在意成長品質與訂單交付穩定性。
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl13$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-08-13T05:09:22Z
+最近一堆Ai股業績好股價卻大跌
+已經搞不清楚漲跌的標準何在？
+幸好我只相信盈再表的預期報酬率
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl14$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-08-13T08:55:17Z
+Michael Burry被軋了
+Grok： 
+Nebius Group（NBIS，前身與 Yandex 相關的 AI 雲端基礎設施公司）在 2026 年 8 月 12 日盤前公佈了優於預期的 Q2 財報，帶動股價大漲34%。 
+當季簽下 4 筆大型 AI 雲端合約，平均每筆價值超過 10 億美元，總合約價值近乎翻 4 倍；新客戶合約價值更大幅成長。客戶承諾總額已超過 400 億美元，並有大量預付款（約 70% 的交易含預付款，可覆蓋最多 60% 基礎設施成本）。管理層上調 2026 年合約電力目標至 5 GW（先前約 4 GW 以上）。 [圖片] 
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl15$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-08-13T09:08:45Z
+Grok： 
+8 月 6 日左右：Burry 在 Substack 公開披露做空 NBIS，進場價約 $211–212，規模比同時做空的 Oracle 還大。他選擇直接做空股票（而非 put），因為當時 put 的隱含波動率超過 100%，太貴。
+他的核心論點是：AI 基礎設施公司資本支出巨大、長天期租約與表外負債風險高、GPU 折舊可能被低估，執行風險大，並稱「The fish have gotten very fat」（魚已經很肥了，好打）。
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl16$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-08-29T01:52:57Z
+Grok： 
+IREN IREN｜AI資料中心／比特幣挖礦
+財報公布後股價大跌約 12.7%，主因調整後獲利表現偏弱；雖然 AI Cloud 業務營收成長強勁，但市場對獲利能力仍有疑慮。
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl17$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-09-11T00:43:47Z
+Grok： 
+ORCL 甲骨文：軟體／雲端。盤中下跌約5.4%，但盤後大漲（約4%-7%），因第一季營收優於預期（成長30%至193億美元），雲端基礎建設營收暴增121%，並上修全年獲利展望。 reuters.com <https://www.reuters.com/technology/oracles-quarterly-revenue-beats-estimates-ai-boom-drives-cloud-demand-2026-09-10/>  
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl18$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-09-12T02:57:44Z
+怎麼股價腰斬了才賣股票？
+Barchart @X
+ChatGPT翻譯： 
+突發消息：甲骨文（Oracle）創辦人 Larry Ellison 將拋售最多價值 75 億美元的 $ORCL 股票，這將是公司歷史上規模最大的內部人股票出售。
+Meta Ai： 
+ORCL (甲骨文)｜產業別：資料庫 / 雲端軟體：早盤因雲端基礎設施營收年增翻倍一度大漲 8.5%，終場翻黑跌 4.6%，走勢震盪。 
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl19$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-09-25T01:15:13Z
+Grok： 
+ORCL（甲骨文）
+產業：科技／軟體與雲端
+昨日下跌約3.5%，因傳出對新墨西哥州資料中心專案發出「不可抗力」通知，拖累股價。
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl20$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-09-26T21:20:05Z
+Grok： 
+2026年9月下旬報導，Oracle已被S&P評為BBB-（投資級最低一檔），再降一級約1200億美元債券將被踢出投資級指數。CDS創歷史新高，2056年到期的6.7%債券殖利率首度突破8%。上週對新墨西哥Stargate相關的Project Jupiter（約1650億美元資料中心）發出不可抗力通知，因管道許可與電力延遲，可延遲付款但未退出專案。
+Google、微軟、Meta、輝達、亞馬遜的CDS也同步上升。Oracle因評級最低、債務最重，成為AI基建信用風險的「溫度計」。市場正重新定價：龐大前期投入由誰買單？債市、股權還是最終客戶？
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl21$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-10-14T10:04:56Z
+ChatGPT： 
+CoreWeave（CRWV）債券殖利率突破15%，反映市場對AI產業融資風險的疑慮。
+該公司2026年6月發行的債券，票面利率為9.625%，市場殖利率已升至約15%，代表債券價格大跌，投資人要求更高的風險補償，但不代表公司已經違約。
+主要原因是CoreWeave大量舉債擴建AI資料中心，利息及資本支出沉重，營收成長未必能轉化為足夠的現金流與獲利。
+我的看法： AI需求旺盛，不代表業者一定賺錢。若融資成本持續上升，或算力價格下跌，龐大投資可能難以回收。若其他AI業者的債券殖利率也同步飆升，可能是AI產業信用風險擴散的警訊。 [圖片] 
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl22$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-10-15T10:12:58Z
+今天盤前ORCL -2.2%
+CRWV -6.4%
+滿手Ai股的人要注意這二檔股票
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl23$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-10-29T02:08:02Z
+Claude： 
+甲骨文（ORCL／軟體與雲端）：股價大漲10.7%，公司在投資人日預估2026至2030財年營收年複合成長率逾35%，2030財年營收至少2,250億美元
+甲骨文（ORCL）：預計2028財年下半年自由現金流轉正，2029財年至少達300億美元
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl24$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-11-02T23:05:29Z
+Grok： 
+Oracle（ORCL，軟體／雲端）：宣布透過債券與股票合計籌資200億美元，用於AI基礎設施擴建，股價大跌逾8%。 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$lbtn_bottom", "", false, "", "/Forum.aspx", false, true))> 
+ 1 <javascript:__doPostBack('ctl00$ContentPlaceHolder1$rptPagerBottom$ctl00$lnkPageBottom','')> 
+ 2
+ 3 <javascript:__doPostBack('ctl00$ContentPlaceHolder1$rptPagerBottom$ctl02$lnkPageBottom','')> 
+ 發表意見
+ Name
+ Required
+ 登入
+發言 <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$btnAdd", "", true, "", "", false, true))> 
+ Required
+ 廣告
+ 執行中...
+執行中...
+ 1. 所提供之盈再表資訊，係應用 洪瑞泰先生所授之方法整合而成，相關著作權歸屬洪瑞泰先生所有。 
+ 2. 資料來源包含但不限於各證券商網站、MoneyDJ、Yahoo Finance、Morningstar、TradingView、
+ Stockanalysis 等公開資訊平台；資料之所有權分別歸屬各該網站。
+ 本站不保證資料之即時性、正確性與完整性，亦不對任何錯誤或遺漏所造成之損失負責。
+ 3. 本站所提供之所有資訊，僅供研究與參考之用，並非任何形式之投資建議或交易邀約。
+ 使用者依據本站資訊所進行之任何投資行為，須自行承擔相關風險與盈虧結果，
+ 本站概不負責。
+ © 2026 盈再表網站 All Rights Reserved.
