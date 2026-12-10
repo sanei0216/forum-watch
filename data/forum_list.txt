@@ -1,5 +1,5 @@
 SOURCE: https://stocks.ddns.net/Forum.aspx
-FETCHED_AT_UTC: 2026-12-09T15:02:37Z
+FETCHED_AT_UTC: 2026-12-10T05:33:24Z
 
 價值投資論壇與盈再表 | 討論區 | stocks.ddns.net
  [圖片] 
@@ -44,156 +44,201 @@ FETCHED_AT_UTC: 2026-12-09T15:02:37Z
  | 
  盈再表 講稿 發言 貼圖 版規 稅 <https://stocks.ddns.net/Forum/1/%e7%9b%88%e5%86%8d%e8%a1%a8-%e8%ac%9b%e7%a8%bf-%e7%99%bc%e8%a8%80-%e8%b2%bc%e5%9c%96-%e7%89%88%e8%a6%8f-%e7%a8%85.aspx?goto=8447> 
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl03$btnCopyLink','')> 
- 168,385 
+ 168,445 
  8
- 168,385 
+ 168,445 
  8
  mikeon88 <https://stocks.ddns.net/Forum/1/%e7%9b%88%e5%86%8d%e8%a1%a8-%e8%ac%9b%e7%a8%bf-%e7%99%bc%e8%a8%80-%e8%b2%bc%e5%9c%96-%e7%89%88%e8%a6%8f-%e7%a8%85.aspx?user=mikeon88> 
  2024-11-01T20:12:00Z
  | 
  定存 <https://stocks.ddns.net/Forum/541/%e5%ae%9a%e5%ad%98.aspx?goto=18401> 
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl04$btnCopyLink','')> 
- 1,592 
+ 2,596 
  15
- 1,592 
+ 2,596 
  15
  Tyler <https://stocks.ddns.net/Forum/541/%e5%ae%9a%e5%ad%98.aspx?user=Tyler> 
  2026-12-09T14:48:01Z
  | 
  宏比特的持股分享 <https://stocks.ddns.net/Forum/12/%e5%ae%8f%e6%af%94%e7%89%b9%e7%9a%84%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?goto=18395> 
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl05$btnCopyLink','')> 
- 350,286 
+ 350,903 
  254
- 350,286 
+ 350,903 
  254
  MrOnePiece <https://stocks.ddns.net/Forum/12/%e5%ae%8f%e6%af%94%e7%89%b9%e7%9a%84%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?user=MrOnePiece> 
  2026-12-09T05:54:46Z
  | 
  Curry持股分享 <https://stocks.ddns.net/Forum/29/Curry%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?goto=18391> 
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl06$btnCopyLink','')> 
- 238,810 
+ 239,209 
  174
- 238,810 
+ 239,209 
  174
  Curry <https://stocks.ddns.net/Forum/29/Curry%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?user=Curry> 
  2026-12-08T22:06:10Z
  | 
  基金 ETF 經理人 <https://stocks.ddns.net/Forum/197/%e5%9f%ba%e9%87%91-ETF-%e7%b6%93%e7%90%86%e4%ba%ba.aspx?goto=18389> 
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl07$btnCopyLink','')> 
- 93,079 
+ 93,280 
  134
- 93,079 
+ 93,280 
  134
  studentHank <https://stocks.ddns.net/Forum/197/%e5%9f%ba%e9%87%91-ETF-%e7%b6%93%e7%90%86%e4%ba%ba.aspx?user=studentHank> 
  2026-12-08T14:46:57Z
  | 
  paulyung99 持股分享 <https://stocks.ddns.net/Forum/332/paulyung99-%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?goto=18386> 
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl08$btnCopyLink','')> 
- 39,575 
+ 39,697 
  35
- 39,575 
+ 39,697 
  35
  paulyung99 <https://stocks.ddns.net/Forum/332/paulyung99-%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?user=paulyung99> 
  2026-12-08T14:04:50Z
  | 
  SDVKY ALSMY... 機械 電器線纜 歐 <https://stocks.ddns.net/Forum/320/SDVKY-ALSMY...-%e6%a9%9f%e6%a2%b0-%e9%9b%bb%e5%99%a8%e7%b7%9a%e7%ba%9c-%e6%ad%90.aspx?goto=18380> 
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl09$btnCopyLink','')> 
- 4,701 
+ 4,771 
  9
- 4,701 
+ 4,771 
  9
  阿宏 <https://stocks.ddns.net/Forum/320/SDVKY-ALSMY...-%e6%a9%9f%e6%a2%b0-%e9%9b%bb%e5%99%a8%e7%b7%9a%e7%ba%9c-%e6%ad%90.aspx?user=阿宏> 
  2026-12-08T03:23:13Z
  | 
  ORCL CRWV NBIS 雲端 Ai <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?goto=18378> 
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl10$btnCopyLink','')> 
- 58,700 
+ 58,804 
  64
- 58,700 
+ 58,804 
  64
  mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
  2026-12-08T00:44:24Z
  | 
  TSLA SPCX 馬斯克 美 <https://stocks.ddns.net/Forum/157/TSLA-SPCX-%e9%a6%ac%e6%96%af%e5%85%8b-%e7%be%8e.aspx?goto=18377> 
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl11$btnCopyLink','')> 
- 196,564 
+ 196,643 
  245
- 196,564 
+ 196,643 
  245
  mikeon88 <https://stocks.ddns.net/Forum/157/TSLA-SPCX-%e9%a6%ac%e6%96%af%e5%85%8b-%e7%be%8e.aspx?user=mikeon88> 
  2026-12-07T12:12:30Z
  | 
  BRK 波克夏 巴菲特 <https://stocks.ddns.net/Forum/11/BRK-%e6%b3%a2%e5%85%8b%e5%a4%8f-%e5%b7%b4%e8%8f%b2%e7%89%b9.aspx?goto=18376> 
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl12$btnCopyLink','')> 
- 409,804 
+ 409,910 
  459
- 409,804 
+ 409,910 
  459
  pnfeedback <https://stocks.ddns.net/Forum/11/BRK-%e6%b3%a2%e5%85%8b%e5%a4%8f-%e5%b7%b4%e8%8f%b2%e7%89%b9.aspx?user=pnfeedback> 
  2026-12-07T06:43:13Z
  | 
  mikeon88持股大公開 <https://stocks.ddns.net/Forum/128/mikeon88%e6%8c%81%e8%82%a1%e5%a4%a7%e5%85%ac%e9%96%8b.aspx?goto=18375> 
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl13$btnCopyLink','')> 
- 443,388 
+ 443,794 
  830
- 443,388 
+ 443,794 
  830
  gracelee <https://stocks.ddns.net/Forum/128/mikeon88%e6%8c%81%e8%82%a1%e5%a4%a7%e5%85%ac%e9%96%8b.aspx?user=gracelee> 
  2026-12-07T06:08:25Z
  | 
  阿宏持股分享 <https://stocks.ddns.net/Forum/21/%e9%98%bf%e5%ae%8f%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?goto=18372> 
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl14$btnCopyLink','')> 
- 394,226 
+ 394,309 
  349
- 394,226 
+ 394,309 
  349
  阿宏 <https://stocks.ddns.net/Forum/21/%e9%98%bf%e5%ae%8f%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?user=阿宏> 
  2026-12-07T04:26:57Z
  | 
  美日歐股與GDP <https://stocks.ddns.net/Forum/6/%e7%be%8e%e6%97%a5%e6%ad%90%e8%82%a1%e8%88%87GDP.aspx?goto=18371> 
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl15$btnCopyLink','')> 
- 482,438 
+ 482,535 
  379
- 482,438 
+ 482,535 
  379
  阿宏 <https://stocks.ddns.net/Forum/6/%e7%be%8e%e6%97%a5%e6%ad%90%e8%82%a1%e8%88%87GDP.aspx?user=阿宏> 
  2026-12-07T04:07:55Z
  | 
  比特幣 bitcoin 加密 虛幣 <https://stocks.ddns.net/Forum/373/%e6%af%94%e7%89%b9%e5%b9%a3-bitcoin-%e5%8a%a0%e5%af%86-%e8%99%9b%e5%b9%a3.aspx?goto=18369> 
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl16$btnCopyLink','')> 
- 69,720 
+ 69,786 
  95
- 69,720 
+ 69,786 
  95
  mikeon88 <https://stocks.ddns.net/Forum/373/%e6%af%94%e7%89%b9%e5%b9%a3-bitcoin-%e5%8a%a0%e5%af%86-%e8%99%9b%e5%b9%a3.aspx?user=mikeon88> 
  2026-12-07T02:35:11Z
  | 
  Huang持股記錄 <https://stocks.ddns.net/Forum/79/Huang%e6%8c%81%e8%82%a1%e8%a8%98%e9%8c%84.aspx?goto=18367> 
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl17$btnCopyLink','')> 
- 55,777 
+ 55,817 
  40
- 55,777 
+ 55,817 
  40
  Huang <https://stocks.ddns.net/Forum/79/Huang%e6%8c%81%e8%82%a1%e8%a8%98%e9%8c%84.aspx?user=Huang> 
  2026-12-07T02:16:57Z
+ | 
+ 傳巴菲特教不易~ <https://stocks.ddns.net/Forum/53/%e5%82%b3%e5%b7%b4%e8%8f%b2%e7%89%b9%e6%95%99%e4%b8%8d%e6%98%93~.aspx?goto=18361> 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl18$btnCopyLink','')> 
+ 116,943 
+ 166
+ 116,943 
+ 166
+ mikeon88 <https://stocks.ddns.net/Forum/53/%e5%82%b3%e5%b7%b4%e8%8f%b2%e7%89%b9%e6%95%99%e4%b8%8d%e6%98%93~.aspx?user=mikeon88> 
+ 2026-12-06T05:13:02Z
+ | 
+ 王聿媃持股分享 <https://stocks.ddns.net/Forum/23/%e7%8e%8b%e8%81%bf%e5%aa%83%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?goto=18349> 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl19$btnCopyLink','')> 
+ 445,410 
+ 439
+ 445,410 
+ 439
+ MrOnePiece <https://stocks.ddns.net/Forum/23/%e7%8e%8b%e8%81%bf%e5%aa%83%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?user=MrOnePiece> 
+ 2026-12-05T03:30:08Z
+ | 
+ pinkdavid持股分享 <https://stocks.ddns.net/Forum/91/pinkdavid%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?goto=18346> 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl20$btnCopyLink','')> 
+ 143,321 
+ 152
+ 143,321 
+ 152
+ pinkdavid <https://stocks.ddns.net/Forum/91/pinkdavid%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?user=pinkdavid> 
+ 2026-12-04T15:36:16Z
+ | 
+ Cwater持股分享 <https://stocks.ddns.net/Forum/256/Cwater%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?goto=18344> 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl21$btnCopyLink','')> 
+ 38,532 
+ 67
+ 38,532 
+ 67
+ Cwater <https://stocks.ddns.net/Forum/256/Cwater%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?user=Cwater> 
+ 2026-12-04T14:37:31Z
+ | 
+ Tyler的持股分享 <https://stocks.ddns.net/Forum/15/Tyler%e7%9a%84%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?goto=18343> 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl22$btnCopyLink','')> 
+ 70,989 
+ 60
+ 70,989 
+ 60
+ Tyler <https://stocks.ddns.net/Forum/15/Tyler%e7%9a%84%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?user=Tyler> 
+ 2026-12-04T14:33:20Z
  | 
  | 1 | 2 <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2','Page$2')> | 3 <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2','Page$3')> | 4 <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2','Page$4')> | ... <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2','Page$5')> | >> <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2','Page$Last')> 
  熱門主題
  美日歐股與GDP
  <https://stocks.ddns.net/Forum/6/美日歐股與GDP.aspx> 
- mikeon88 482,438次觀看 
+ mikeon88 482,535次觀看 
  台股與GDP
  <https://stocks.ddns.net/Forum/5/台股與GDP.aspx> 
- mikeon88 468,437次觀看 
+ mikeon88 468,528次觀看 
  王聿媃持股分享
  <https://stocks.ddns.net/Forum/23/王聿媃持股分享.aspx> 
- 王聿媃 445,372次觀看 
+ 王聿媃 445,410次觀看 
  mikeon88持股大公開
  <https://stocks.ddns.net/Forum/128/mikeon88持股大公開.aspx> 
- Curry 443,388次觀看 
+ Curry 443,794次觀看 
  BRK 波克夏 巴菲特
  <https://stocks.ddns.net/Forum/11/BRK-波克夏-巴菲特.aspx> 
- mikeon88 409,804次觀看 
+ mikeon88 409,910次觀看 
  熱門回覆
  mikeon88持股大公開
  <https://stocks.ddns.net/Forum/128/mikeon88持股大公開.aspx> 
