@@ -1,5 +1,5 @@
-SOURCE: https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?goto=18378
-FETCHED_AT_UTC: 2026-12-14T10:58:19Z
+SOURCE: https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?goto=18459
+FETCHED_AT_UTC: 2026-12-16T03:48:22Z
 
 價值投資論壇 | ORCL CRWV NBIS 雲端 Ai | stocks.ddns.net
  [圖片] 
@@ -136,6 +136,12 @@ IREN：AI資料中心
 NVDA：AI半導體
 AVGO：半導體
 MU：記憶體
+ [圖片] 
+ mikeon88 <https://stocks.ddns.net/Forum/228/ORCL-CRWV-NBIS-%e9%9b%b2%e7%ab%af-Ai.aspx?user=mikeon88> 
+ <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$rptComments$ctl11$btnCopyCommentLink", "", true, "", "", false, true))> 
+ 2026-12-16T01:53:36Z
+ChatGPT： 
+Oracle（ORCL）｜企業軟體、雲端運算：股價大漲約 10%，第三季營收展望優於預期，並宣布取得 420 億美元大型雲端合約。
  <javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$ContentPlaceHolder1$lbtn_bottom", "", false, "", "/Forum.aspx", false, true))> 
  1 <javascript:__doPostBack('ctl00$ContentPlaceHolder1$rptPagerBottom$ctl00$lnkPageBottom','')> 
  2 <javascript:__doPostBack('ctl00$ContentPlaceHolder1$rptPagerBottom$ctl01$lnkPageBottom','')> 
