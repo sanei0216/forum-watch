@@ -1,5 +1,5 @@
 SOURCE: https://stocks.ddns.net/Forum.aspx
-FETCHED_AT_UTC: 2026-12-30T08:32:33Z
+FETCHED_AT_UTC: 2026-12-30T16:28:21Z
 
 價值投資論壇與盈再表 | 討論區 | stocks.ddns.net
  [圖片] 
@@ -43,200 +43,200 @@ FETCHED_AT_UTC: 2026-12-30T08:32:33Z
  |  
  | 
  盈再表 講稿 發言 貼圖 版規 稅 <https://stocks.ddns.net/Forum/1/%e7%9b%88%e5%86%8d%e8%a1%a8-%e8%ac%9b%e7%a8%bf-%e7%99%bc%e8%a8%80-%e8%b2%bc%e5%9c%96-%e7%89%88%e8%a6%8f-%e7%a8%85.aspx?goto=8447> 
- 170,943 
+ 171,003 
  8
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl03$btnCopyLink','')> 
- 170,943 
+ 171,003 
  8
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl03$LinkButton1','')> 
  mikeon88 <https://stocks.ddns.net/Forum/1/%e7%9b%88%e5%86%8d%e8%a1%a8-%e8%ac%9b%e7%a8%bf-%e7%99%bc%e8%a8%80-%e8%b2%bc%e5%9c%96-%e7%89%88%e8%a6%8f-%e7%a8%85.aspx?user=mikeon88> 
  2024-11-01T20:12:00Z
  | 
- BRK 波克夏 巴菲特 <https://stocks.ddns.net/Forum/11/BRK-%e6%b3%a2%e5%85%8b%e5%a4%8f-%e5%b7%b4%e8%8f%b2%e7%89%b9.aspx?goto=18576> 
- 418,449 
- 480
+ Jason的投資學習與持股分享 <https://stocks.ddns.net/Forum/425/Jason%e7%9a%84%e6%8a%95%e8%b3%87%e5%ad%b8%e7%bf%92%e8%88%87%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?goto=18581> 
+ 98,131 
+ 117
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl04$btnCopyLink','')> 
- 418,449 
- 480
+ 98,131 
+ 117
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl04$LinkButton1','')> 
+ 王聿媃 <https://stocks.ddns.net/Forum/425/Jason%e7%9a%84%e6%8a%95%e8%b3%87%e5%ad%b8%e7%bf%92%e8%88%87%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?user=王聿媃> 
+ 2026-12-30T16:18:18Z
+ | 
+ pinkdavid持股分享 <https://stocks.ddns.net/Forum/91/pinkdavid%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?goto=18580> 
+ 149,638 
+ 163
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl05$btnCopyLink','')> 
+ 149,638 
+ 163
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl05$LinkButton1','')> 
+ Jason <https://stocks.ddns.net/Forum/91/pinkdavid%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?user=Jason> 
+ 2026-12-30T15:36:55Z
+ | 
+ BRK 波克夏 巴菲特 <https://stocks.ddns.net/Forum/11/BRK-%e6%b3%a2%e5%85%8b%e5%a4%8f-%e5%b7%b4%e8%8f%b2%e7%89%b9.aspx?goto=18576> 
+ 419,102 
+ 480
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl06$btnCopyLink','')> 
+ 419,102 
+ 480
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl06$LinkButton1','')> 
  pnfeedback <https://stocks.ddns.net/Forum/11/BRK-%e6%b3%a2%e5%85%8b%e5%a4%8f-%e5%b7%b4%e8%8f%b2%e7%89%b9.aspx?user=pnfeedback> 
  2026-12-30T07:13:00Z
  | 
  華固 永信 根基... 建房 台 <https://stocks.ddns.net/Forum/95/%e8%8f%af%e5%9b%ba-%e6%b0%b8%e4%bf%a1-%e6%a0%b9%e5%9f%ba...-%e5%bb%ba%e6%88%bf-%e5%8f%b0.aspx?goto=18574> 
- 99,846 
+ 100,442 
  81
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl05$btnCopyLink','')> 
- 99,846 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl07$btnCopyLink','')> 
+ 100,442 
  81
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl05$LinkButton1','')> 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl07$LinkButton1','')> 
  mikeon88 <https://stocks.ddns.net/Forum/95/%e8%8f%af%e5%9b%ba-%e6%b0%b8%e4%bf%a1-%e6%a0%b9%e5%9f%ba...-%e5%bb%ba%e6%88%bf-%e5%8f%b0.aspx?user=mikeon88> 
  2026-12-30T06:37:58Z
  | 
  比特幣 bitcoin 加密 虛幣 <https://stocks.ddns.net/Forum/373/%e6%af%94%e7%89%b9%e5%b9%a3-bitcoin-%e5%8a%a0%e5%af%86-%e8%99%9b%e5%b9%a3.aspx?goto=18573> 
- 70,707 
+ 71,183 
  96
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl06$btnCopyLink','')> 
- 70,707 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl08$btnCopyLink','')> 
+ 71,183 
  96
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl06$LinkButton1','')> 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl08$LinkButton1','')> 
  mikeon88 <https://stocks.ddns.net/Forum/373/%e6%af%94%e7%89%b9%e5%b9%a3-bitcoin-%e5%8a%a0%e5%af%86-%e8%99%9b%e5%b9%a3.aspx?user=mikeon88> 
  2026-12-30T05:11:28Z
  | 
- pinkdavid持股分享 <https://stocks.ddns.net/Forum/91/pinkdavid%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?goto=18572> 
- 149,071 
- 161
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl07$btnCopyLink','')> 
- 149,071 
- 161
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl07$LinkButton1','')> 
- pinkdavid <https://stocks.ddns.net/Forum/91/pinkdavid%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?user=pinkdavid> 
- 2026-12-30T00:36:43Z
- | 
  王聿媃持股分享 <https://stocks.ddns.net/Forum/23/%e7%8e%8b%e8%81%bf%e5%aa%83%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?goto=18569> 
- 449,825 
+ 450,147 
  441
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl08$btnCopyLink','')> 
- 449,825 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl09$btnCopyLink','')> 
+ 450,147 
  441
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl08$LinkButton1','')> 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl09$LinkButton1','')> 
  王聿媃 <https://stocks.ddns.net/Forum/23/%e7%8e%8b%e8%81%bf%e5%aa%83%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?user=王聿媃> 
  2026-12-29T16:10:46Z
  | 
  chunhsieh的買賣紀錄 持股 <https://stocks.ddns.net/Forum/185/chunhsieh%e7%9a%84%e8%b2%b7%e8%b3%a3%e7%b4%80%e9%8c%84-%e6%8c%81%e8%82%a1.aspx?goto=18567> 
- 209,840 
+ 210,077 
  199
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl09$btnCopyLink','')> 
- 209,840 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl10$btnCopyLink','')> 
+ 210,077 
  199
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl09$LinkButton1','')> 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl10$LinkButton1','')> 
  chunhsieh <https://stocks.ddns.net/Forum/185/chunhsieh%e7%9a%84%e8%b2%b7%e8%b3%a3%e7%b4%80%e9%8c%84-%e6%8c%81%e8%82%a1.aspx?user=chunhsieh> 
  2026-12-29T13:12:48Z
  | 
  網頁盈再表 stocks.ddns.net <https://stocks.ddns.net/Forum/7/%e7%b6%b2%e9%a0%81%e7%9b%88%e5%86%8d%e8%a1%a8-stocks.ddns.net.aspx?goto=18563> 
- 522,094 
+ 522,202 
  1,888
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl10$btnCopyLink','')> 
- 522,094 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl11$btnCopyLink','')> 
+ 522,202 
  1,888
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl10$LinkButton1','')> 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl11$LinkButton1','')> 
  Rosco <https://stocks.ddns.net/Forum/7/%e7%b6%b2%e9%a0%81%e7%9b%88%e5%86%8d%e8%a1%a8-stocks.ddns.net.aspx?user=Rosco> 
  2026-12-29T07:00:21Z
  | 
  jcl0102 持股分享 <https://stocks.ddns.net/Forum/25/jcl0102-%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?goto=18560> 
- 20,369 
+ 20,466 
  26
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl11$btnCopyLink','')> 
- 20,369 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl12$btnCopyLink','')> 
+ 20,466 
  26
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl11$LinkButton1','')> 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl12$LinkButton1','')> 
  jcl0102 <https://stocks.ddns.net/Forum/25/jcl0102-%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?user=jcl0102> 
  2026-12-28T14:13:27Z
  | 
  CCL RCL 遊輪 <https://stocks.ddns.net/Forum/135/CCL-RCL-%e9%81%8a%e8%bc%aa.aspx?goto=18559> 
- 25,715 
+ 25,794 
  22
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl12$btnCopyLink','')> 
- 25,715 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl13$btnCopyLink','')> 
+ 25,794 
  22
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl12$LinkButton1','')> 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl13$LinkButton1','')> 
  mikeon88 <https://stocks.ddns.net/Forum/135/CCL-RCL-%e9%81%8a%e8%bc%aa.aspx?user=mikeon88> 
  2026-12-28T13:48:46Z
  | 
  假如川普再度當選後的投資策略 <https://stocks.ddns.net/Forum/371/%e5%81%87%e5%a6%82%e5%b7%9d%e6%99%ae%e5%86%8d%e5%ba%a6%e7%95%b6%e9%81%b8%e5%be%8c%e7%9a%84%e6%8a%95%e8%b3%87%e7%ad%96%e7%95%a5.aspx?goto=18558> 
- 248,279 
+ 248,370 
  262
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl13$btnCopyLink','')> 
- 248,279 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl14$btnCopyLink','')> 
+ 248,370 
  262
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl13$LinkButton1','')> 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl14$LinkButton1','')> 
  mikeon88 <https://stocks.ddns.net/Forum/371/%e5%81%87%e5%a6%82%e5%b7%9d%e6%99%ae%e5%86%8d%e5%ba%a6%e7%95%b6%e9%81%b8%e5%be%8c%e7%9a%84%e6%8a%95%e8%b3%87%e7%ad%96%e7%95%a5.aspx?user=mikeon88> 
  2026-12-28T07:32:52Z
  | 
  金融 銀行 保險 證券 台 <https://stocks.ddns.net/Forum/259/%e9%87%91%e8%9e%8d-%e9%8a%80%e8%a1%8c-%e4%bf%9d%e9%9a%aa-%e8%ad%89%e5%88%b8-%e5%8f%b0.aspx?goto=18556> 
- 115,237 
+ 115,306 
  225
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl14$btnCopyLink','')> 
- 115,237 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl15$btnCopyLink','')> 
+ 115,306 
  225
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl14$LinkButton1','')> 
+ <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl15$LinkButton1','')> 
  阿宏 <https://stocks.ddns.net/Forum/259/%e9%87%91%e8%9e%8d-%e9%8a%80%e8%a1%8c-%e4%bf%9d%e9%9a%aa-%e8%ad%89%e5%88%b8-%e5%8f%b0.aspx?user=阿宏> 
  2026-12-28T06:57:03Z
  | 
- Jason的投資學習與持股分享 <https://stocks.ddns.net/Forum/425/Jason%e7%9a%84%e6%8a%95%e8%b3%87%e5%ad%b8%e7%bf%92%e8%88%87%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?goto=18555> 
- 97,925 
- 114
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl15$btnCopyLink','')> 
- 97,925 
- 114
- <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl15$LinkButton1','')> 
- Jason <https://stocks.ddns.net/Forum/425/Jason%e7%9a%84%e6%8a%95%e8%b3%87%e5%ad%b8%e7%bf%92%e8%88%87%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?user=Jason> 
- 2026-12-28T06:37:38Z
- | 
  複委託 <https://stocks.ddns.net/Forum/172/%e8%a4%87%e5%a7%94%e8%a8%97.aspx?goto=18553> 
- 64,326 
+ 64,384 
  85
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl16$btnCopyLink','')> 
- 64,326 
+ 64,384 
  85
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl16$LinkButton1','')> 
  Rosco <https://stocks.ddns.net/Forum/172/%e8%a4%87%e5%a7%94%e8%a8%97.aspx?user=Rosco> 
  2026-12-28T04:45:51Z
  | 
  討論區設計 <https://stocks.ddns.net/Forum/448/%e8%a8%8e%e8%ab%96%e5%8d%80%e8%a8%ad%e8%a8%88.aspx?goto=18552> 
- 39,398 
+ 39,459 
  246
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl17$btnCopyLink','')> 
- 39,398 
+ 39,459 
  246
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl17$LinkButton1','')> 
  Rosco <https://stocks.ddns.net/Forum/448/%e8%a8%8e%e8%ab%96%e5%8d%80%e8%a8%ad%e8%a8%88.aspx?user=Rosco> 
  2026-12-28T03:49:45Z
  | 
  期權 融資 槓桿 質押 信貸 借錢 <https://stocks.ddns.net/Forum/48/%e6%9c%9f%e6%ac%8a-%e8%9e%8d%e8%b3%87-%e6%a7%93%e6%a1%bf-%e8%b3%aa%e6%8a%bc-%e4%bf%a1%e8%b2%b8-%e5%80%9f%e9%8c%a2.aspx?goto=18549> 
- 134,928 
+ 134,981 
  232
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl18$btnCopyLink','')> 
- 134,928 
+ 134,981 
  232
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl18$LinkButton1','')> 
  mikeon88 <https://stocks.ddns.net/Forum/48/%e6%9c%9f%e6%ac%8a-%e8%9e%8d%e8%b3%87-%e6%a7%93%e6%a1%bf-%e8%b3%aa%e6%8a%bc-%e4%bf%a1%e8%b2%b8-%e5%80%9f%e9%8c%a2.aspx?user=mikeon88> 
  2026-12-28T00:07:24Z
  | 
  Mason森林農場 持股 <https://stocks.ddns.net/Forum/262/Mason%e6%a3%ae%e6%9e%97%e8%be%b2%e5%a0%b4-%e6%8c%81%e8%82%a1.aspx?goto=18543> 
- 103,229 
+ 103,280 
  88
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl19$btnCopyLink','')> 
- 103,229 
+ 103,280 
  88
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl19$LinkButton1','')> 
  masonliu <https://stocks.ddns.net/Forum/262/Mason%e6%a3%ae%e6%9e%97%e8%be%b2%e5%a0%b4-%e6%8c%81%e8%82%a1.aspx?user=masonliu> 
  2026-12-26T04:21:19Z
  | 
  Zeno持股分享 <https://stocks.ddns.net/Forum/19/Zeno%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?goto=18536> 
- 144,295 
+ 144,356 
  126
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl20$btnCopyLink','')> 
- 144,295 
+ 144,356 
  126
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl20$LinkButton1','')> 
  Zeno <https://stocks.ddns.net/Forum/19/Zeno%e6%8c%81%e8%82%a1%e5%88%86%e4%ba%ab.aspx?user=Zeno> 
  2026-12-25T23:59:01Z
  | 
  NVDA ANT ChatGPT Ai 美 <https://stocks.ddns.net/Forum/143/NVDA-ANT-ChatGPT-Ai-%e7%be%8e.aspx?goto=18524> 
- 374,422 
+ 374,481 
  541
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl21$btnCopyLink','')> 
- 374,422 
+ 374,481 
  541
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl21$LinkButton1','')> 
  mikeon88 <https://stocks.ddns.net/Forum/143/NVDA-ANT-ChatGPT-Ai-%e7%be%8e.aspx?user=mikeon88> 
  2026-12-25T03:26:29Z
  | 
  台幣換美金 匯率 <https://stocks.ddns.net/Forum/94/%e5%8f%b0%e5%b9%a3%e6%8f%9b%e7%be%8e%e9%87%91-%e5%8c%af%e7%8e%87.aspx?goto=18523> 
- 46,251 
+ 46,313 
  44
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl22$btnCopyLink','')> 
- 46,251 
+ 46,313 
  44
  <javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridView2$ctl22$LinkButton1','')> 
  mikeon88 <https://stocks.ddns.net/Forum/94/%e5%8f%b0%e5%b9%a3%e6%8f%9b%e7%be%8e%e9%87%91-%e5%8c%af%e7%8e%87.aspx?user=mikeon88> 
@@ -246,19 +246,19 @@ FETCHED_AT_UTC: 2026-12-30T08:32:33Z
  熱門主題
  美日歐股與GDP
  <https://stocks.ddns.net/Forum/6/美日歐股與GDP.aspx> 
- mikeon88 487,654次觀看 
+ mikeon88 487,677次觀看 
  台股與GDP
  <https://stocks.ddns.net/Forum/5/台股與GDP.aspx> 
- mikeon88 476,417次觀看 
+ mikeon88 476,464次觀看 
  mikeon88持股大公開
  <https://stocks.ddns.net/Forum/128/mikeon88持股大公開.aspx> 
- Curry 456,678次觀看 
+ Curry 456,880次觀看 
  王聿媃持股分享
  <https://stocks.ddns.net/Forum/23/王聿媃持股分享.aspx> 
- 王聿媃 449,825次觀看 
+ 王聿媃 450,147次觀看 
  BRK 波克夏 巴菲特
  <https://stocks.ddns.net/Forum/11/BRK-波克夏-巴菲特.aspx> 
- mikeon88 418,449次觀看 
+ mikeon88 419,102次觀看 
  熱門回覆
  mikeon88持股大公開
  <https://stocks.ddns.net/Forum/128/mikeon88持股大公開.aspx> 
